@@ -63,6 +63,7 @@ Default command: `npm test` (Playwright, Chromium). No `webServer` block — the
 
 ## Documentation
 
+- [GUIDE.md](./GUIDE.md) — how APIs work, dependencies, and UI step-by-step flows
 - [DESIGN.md](./DESIGN.md) — architecture, assumptions, trade-offs
 - [AI_USAGE.md](./AI_USAGE.md) — AI assistance summary
 - API setup: linked API repository README
