@@ -7,7 +7,7 @@ React + TypeScript frontend for the Warehouse Management System take-home.
 ## Repositories
 
 - UI (this repo): warehouse-ui
-- API: [warehouse-api](https://github.com/REPLACE_OWNER/warehouse-api) — see that README for migrate/seed/runserver
+- API: [warehouse-api](https://github.com/harshkapdi35-pixel/warehouse-api) — see that README for migrate/seed/runserver
 
 ## Features
 
