@@ -1,0 +1,8 @@
+{
+  "env": {
+    "VITE_API_BASE_URL": "{api_url}",
+    "REACT_APP_API_BASE_URL": "{api_url}",
+    "API_BASE_URL": "{api_url}",
+    "HOST": "127.0.0.1"
+  }
+}
