@@ -69,8 +69,7 @@ Default command: `npm test` (Playwright, Chromium). No `webServer` block — the
 
 ## Hosted demo
 
-Fill in after deployment:
-
-- UI: `https://…`
-- API: `https://…`
-- Login: UI `/login`
+- UI: https://harshkapdi35-pixel.github.io/warehouse-ui/
+- Login: https://harshkapdi35-pixel.github.io/warehouse-ui/login
+- API: see [SUBMISSION.md](../SUBMISSION.md) / Cloudflare tunnel or Render after verification
+- Demo usernames: `demo_admin`, `demo_auditor`, `demo_technician` (passwords only in submission form)
